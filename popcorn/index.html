@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snack Shield</title>
+    <link rel="stylesheet" href="./assets/css/popcorn.css" />
+    <script src="./assets/js/levels.js" defer></script>
+    <script src="./assets/js/popcorn.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <div class="game-title">Snack Shield</div>
+      <canvas id="game" width="1280" height="720"></canvas>
+
+      <section id="startOverlay" class="overlay">
+        <div class="card">
+          <h1>Snack Shield</h1>
+          <p>Arrow keys: move</p>
+          <p>Spacebar: bubble shield</p>
+          <p>Hide behind snacks to block flying popcorn.</p>
+          <button id="startButton">Start Game</button>
+        </div>
+      </section>
+
+      <section id="mapOverlay" class="overlay hidden">
+        <div class="map-card">
+          <header class="map-header">
+            <h1>Level Path</h1>
+            <p id="mapSummary">Choose a stepping stone.</p>
+          </header>
+          <div id="levelPath" class="level-path" aria-label="Level progress"></div>
+        </div>
+      </section>
+
+      <section id="levelOverlay" class="overlay hidden">
+        <div class="card">
+          <h1 id="levelTitle">Level 1</h1>
+          <p id="levelText">Move to the glowing target.</p>
+          <button id="continueButton">Continue</button>
+        </div>
+      </section>
+
+      <section id="gameOverOverlay" class="overlay hidden">
+        <div class="card">
+          <h1>Game Over</h1>
+          <p id="finalScore">You reached level 1.</p>
+          <button id="restartButton">Back to Map</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
